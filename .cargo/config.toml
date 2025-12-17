@@ -8,7 +8,7 @@ target = "thumbv8m.main-none-eabihf"
 [target.thumbv8m.main-none-eabihf]
 rustflags = [
      # "-C", "link-arg=-T/home/elsa/stm32-rs/stm32wba/src/stm32wba55/device.x",
-     "-C", "link-arg=-T/home/william/projects/rust/stm32-rs/stm32wba/src/stm32wba55/device.x",
+     "-C", "link-arg=-Tdevice.x",
      "-C", "link-arg=-Tlink.x",
      "-C", "link-arg=-Tdefmt.x",
 ]
